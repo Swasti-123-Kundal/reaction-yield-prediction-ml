@@ -56,7 +56,7 @@ Steps involved:
 * Scikit-learn
 * Matplotlib
 * VS Code
-* 
+ 
 ## Project Structure
 
 
